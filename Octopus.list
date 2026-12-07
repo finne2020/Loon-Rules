@@ -1,0 +1,9 @@
+# NAME: Octopus
+# 八达通分流规则
+
+USER-AGENT,OctopusQuickBuild*
+DOMAIN-SUFFIX,octopus.com.hk
+DOMAIN-SUFFIX,octopuscards.com
+DOMAIN-SUFFIX,octopus-cards.com
+DOMAIN-SUFFIX,oepay.com.hk
+DOMAIN,octopus.queue-it.net
