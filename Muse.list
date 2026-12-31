@@ -1,0 +1,38 @@
+# NAME: Muse
+# Meta Muse (muse.ai) 分流规则（精简版）
+# 覆盖主站、后端 API、云端 VM、附件/产物、登录鉴权与隐私网关，
+# 不使用 facebook.com / instagram.com / meta.com 等大后缀，避免连坐其他 Meta 产品。
+# 用法：作为 Loon 远程规则引用，策略选 Muse 专用策略组，
+# 并排在通用 AI、Facebook、Proxy 等远程规则之前优先命中。
+# 注意：www.facebook.com 为精确域名一行，如 Facebook 有单独策略组且不希望被抢占，可删掉该行。
+
+# 核心域名
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN,ai.meta.com
+
+# 登录鉴权与 Graph API（精确域名）
+DOMAIN,auth.meta.com
+DOMAIN,accounts.meta.com
+DOMAIN,accountscenter.meta.com
+DOMAIN,gateway.accountscenter.meta.com
+DOMAIN,meta.graph.meta.com
+DOMAIN,ar.graph.meta.com
+DOMAIN,graph.facebook.com
+DOMAIN,b-graph.facebook.com
+DOMAIN,www.facebook.com
+
+# 基础设施与隐私网关
+DOMAIN,hatch.ecto1.ai
+DOMAIN-SUFFIX,ecto1usercontent.com
+DOMAIN,node.hatch.one
+DOMAIN,meta-ohttp-config-prod.fastly-edge.com
+DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
+DOMAIN,meta.hpke-keys.privacy-gateway.cloudflare.com
+DOMAIN,meta.privacy-gateway.cloudflare.com
+
+# 可选（社区规则曾收录，上游最新版已移除，默认不启用）
+# DOMAIN-SUFFIX,hatch.club
+# DOMAIN-SUFFIX,ecto1.ai
