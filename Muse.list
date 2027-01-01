@@ -8,10 +8,17 @@
 
 # 核心域名
 DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,museai.com
 DOMAIN-SUFFIX,meta.ai
 DOMAIN-SUFFIX,metaaivm.com
 DOMAIN-SUFFIX,metaaiusercontent.com
 DOMAIN,ai.meta.com
+
+# 实时语音与听写（精确域名）
+DOMAIN,genai-hatch-realtime.facebook.com
+DOMAIN,meta-ai-realtime.facebook.com
+DOMAIN,shortwave.facebook.com
+DOMAIN,ar-genai.graph.meta.com
 
 # 登录鉴权与 Graph API（精确域名）
 DOMAIN,auth.meta.com

@@ -28,9 +28,9 @@ https://raw.githubusercontent.com/finne2020/Loon-Rules/main/Octopus.list, policy
 
 ## Muse
 
-Meta Muse（muse.ai）精简分流规则，共 21 条生效规则。
+Meta Muse（muse.ai）精简分流规则，共 26 条生效规则。
 
-覆盖主站、后端 API、云端 VM、附件/产物、登录鉴权与隐私网关；鉴权域名全部使用精确域名，不使用 `facebook.com`、`instagram.com`、`threads`、`whatsapp`、`meta.com` 等大后缀，避免连坐其他 Meta 产品。
+覆盖主站、后端 API、云端 VM、附件/产物、实时语音与听写、登录鉴权与隐私网关；鉴权与语音域名全部使用精确域名，不使用 `facebook.com`、`instagram.com`、`threads`、`whatsapp`、`meta.com` 等大后缀，避免连坐其他 Meta 产品。
 
 在 Loon 中以远程规则引用（把 `policy` 换成你自己的策略组），并排在通用 AI、Facebook、Proxy 等远程规则之前优先命中：
 
